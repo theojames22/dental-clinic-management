@@ -1,0 +1,38 @@
+{
+    "admin": [
+        {
+            "username": "admin",
+            "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+            "name": "System Administrator",
+            "email": "admin@dentalclinic.com",
+            "avatar": "\ud83d\udc68\u200d\ud83d\udcbc",
+            "last_login": null,
+            "phone": "+1 (555) 000-0001",
+            "join_date": "2024-01-01"
+        }
+    ],
+    "receptionist": [
+        {
+            "username": "reception",
+            "password": "5d37ed314cf2b5c8462b52b12cd512e2ac4a180e75598da4f12bfb0dea6d0a67",
+            "name": "Jane Smith",
+            "email": "reception@dentalclinic.com",
+            "avatar": "\ud83d\udc69\u200d\ud83d\udcbc",
+            "last_login": null,
+            "phone": "+1 (555) 000-0002",
+            "join_date": "2024-01-15"
+        }
+    ],
+    "dentist": [
+        {
+            "username": "dr.smith",
+            "password": "22990c57fbef2aeac16a2bf5e0caeafc43717c99e2040b0e3ac8d468d42794f0",
+            "name": "Dr. John Smith",
+            "email": "dr.smith@dentalclinic.com",
+            "avatar": "\ud83e\uddb7",
+            "last_login": null,
+            "phone": "+1 (555) 000-0003",
+            "join_date": "2024-02-01"
+        }
+    ]
+}
